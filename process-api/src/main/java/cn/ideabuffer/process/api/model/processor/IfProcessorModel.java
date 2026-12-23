@@ -10,11 +10,14 @@ import cn.ideabuffer.process.core.processors.IfProcessor;
 import cn.ideabuffer.process.core.rules.Rule;
 import org.jetbrains.annotations.NotNull;
 
+import java.io.Serial;
+
 /**
  * @author sangjian.sj
  * @date 2020/06/22
  */
 public class IfProcessorModel<R extends IfProcessor> extends ProcessorModel<R> {
+    @Serial
     private static final long serialVersionUID = 1656596845938118061L;
 
     private RuleModel ruleModel;

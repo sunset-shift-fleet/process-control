@@ -2,6 +2,7 @@ package cn.ideabuffer.process.api.model;
 
 import cn.ideabuffer.process.api.model.executor.ExecutorModel;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -10,6 +11,7 @@ import java.io.Serializable;
  */
 public class ExecuteModel implements Serializable {
 
+    @Serial
     private static final long serialVersionUID = 4938880460225168507L;
 
     private boolean parallel;

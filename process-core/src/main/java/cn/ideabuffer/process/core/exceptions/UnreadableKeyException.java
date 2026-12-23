@@ -1,11 +1,14 @@
 package cn.ideabuffer.process.core.exceptions;
 
+import java.io.Serial;
+
 /**
  * @author sangjian.sj
  * @date 2020/06/09
  */
 public class UnreadableKeyException extends RuntimeException {
 
+    @Serial
     private static final long serialVersionUID = -7420046267833453704L;
 
     public UnreadableKeyException() {

@@ -10,12 +10,15 @@ import cn.ideabuffer.process.core.processors.WhileProcessor;
 import cn.ideabuffer.process.core.rules.Rule;
 import org.jetbrains.annotations.NotNull;
 
+import java.io.Serial;
+
 /**
  * @author sangjian.sj
  * @date 2020/06/22
  */
 public class WhileProcessorModel<R extends WhileProcessor> extends ProcessorModel<R> {
 
+    @Serial
     private static final long serialVersionUID = 7517527441917002800L;
     private RuleModel ruleModel;
     private BranchNodeModel branchModel;

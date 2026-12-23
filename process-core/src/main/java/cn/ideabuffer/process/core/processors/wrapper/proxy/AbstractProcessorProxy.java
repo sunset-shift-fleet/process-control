@@ -67,15 +67,15 @@ public abstract class AbstractProcessorProxy<P extends Processor<R>, R> implemen
 
     @Override
     public void initialize() {
-        if (this.target instanceof Lifecycle) {
-            LifecycleManager.initialize((Lifecycle)this.target);
+        if (this.target instanceof Lifecycle lifecycle) {
+            LifecycleManager.initialize(lifecycle);
         }
     }
 
     @Override
     public void destroy() {
-        if (this.target instanceof Lifecycle) {
-            LifecycleManager.destroy((Lifecycle)this.target);
+        if (this.target instanceof Lifecycle lifecycle) {
+            LifecycleManager.destroy(lifecycle);
         }
     }
 }

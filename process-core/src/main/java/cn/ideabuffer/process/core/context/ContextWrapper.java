@@ -116,8 +116,8 @@ public class ContextWrapper implements Context {
         if (keyCheck && !writableKey(k)) {
             throw new UnwritableKeyException(k + " is not writable, check the registration of the key!");
         }
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper)context).put(k, value, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            return wrapper.put(k, value, false, false);
         }
         return context.put(k, value);
     }
@@ -140,8 +140,8 @@ public class ContextWrapper implements Context {
         if (keyCheck && !writableKey(k)) {
             throw new UnwritableKeyException(k + " is not writable, check the registration of the key!");
         }
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper)context).putIfAbsent(k, value, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            return wrapper.putIfAbsent(k, value, false, false);
         }
         return context.putIfAbsent(k, value);
     }
@@ -179,8 +179,8 @@ public class ContextWrapper implements Context {
         if (keyCheck && !readableKey(k)) {
             throw new UnreadableKeyException(k + " is not readable, check the registration of the key!");
         }
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper)context).get(k, defaultValue, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            return wrapper.get(k, defaultValue, false, false);
         }
         return context.get(k, defaultValue);
     }
@@ -207,8 +207,8 @@ public class ContextWrapper implements Context {
         if (keyCheck && !readableKey(k)) {
             throw new UnreadableKeyException(k + " is not readable, check the registration of the key!");
         }
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper)context).containsKey(k, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            return wrapper.containsKey(k, false, false);
         }
         return context.containsKey(k);
     }
@@ -234,8 +234,8 @@ public class ContextWrapper implements Context {
         if (keyCheck && !writableKey(k)) {
             throw new UnwritableKeyException(k + " is not writable, check the registration of the key!");
         }
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper)context).remove(k, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            return wrapper.remove(k, false, false);
         }
         return context.remove(k);
     }
@@ -265,8 +265,8 @@ public class ContextWrapper implements Context {
             }
             map.put(k, entry.getValue());
         }
-        if (context instanceof ContextWrapper) {
-            ((ContextWrapper)context).putAll(map, false, false);
+        if (context instanceof ContextWrapper wrapper) {
+            wrapper.putAll(map, false, false);
         } else {
             context.putAll(map);
         }

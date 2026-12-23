@@ -1,5 +1,6 @@
 package cn.ideabuffer.process.core.status;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -9,6 +10,7 @@ import java.io.Serializable;
 public class ProcessErrorCode implements Serializable {
     public static final ProcessErrorCode SYSTEM_ERROR = new ProcessErrorCode("system_error", "系统错误");
     public static final ProcessErrorCode PARAMS_ERROR = new ProcessErrorCode("params_error", "参数错误");
+    @Serial
     private static final long serialVersionUID = -4794736288978072418L;
     private String code;
     private String message;

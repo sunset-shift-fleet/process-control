@@ -14,6 +14,7 @@ import cn.ideabuffer.process.core.rules.Rule;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
+import java.io.Serial;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -23,6 +24,7 @@ import java.util.List;
  */
 public class ExecutableNodeModel<R extends ExecutableNode> extends NodeModel<R> {
 
+    @Serial
     private static final long serialVersionUID = -5937473465701980282L;
 
     private ProcessorModel processorModel;

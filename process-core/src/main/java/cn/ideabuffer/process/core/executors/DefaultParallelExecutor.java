@@ -33,8 +33,8 @@ public class DefaultParallelExecutor implements ParallelExecutor {
                 try {
                     return node.execute(context);
                 } catch (Exception e) {
-                    if (e instanceof RuntimeException) {
-                        throw (RuntimeException)e;
+                    if (e instanceof RuntimeException exception) {
+                        throw exception;
                     } else {
                         throw new ProcessException(e);
                     }

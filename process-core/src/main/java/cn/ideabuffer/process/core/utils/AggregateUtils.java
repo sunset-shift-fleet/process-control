@@ -53,8 +53,8 @@ public class AggregateUtils {
             return processor.process(ctx);
         } catch (Exception e) {
             LOGGER.error("invoke process error", e);
-            if (e instanceof RuntimeException) {
-                throw (RuntimeException)e;
+            if (e instanceof RuntimeException exception) {
+                throw exception;
             } else {
                 throw new ProcessException(e);
             }

@@ -144,11 +144,11 @@ public final class ResultPredicates {
             @Override
             public boolean apply(@Nullable Number input) {
                 checkNotNull(input);
-                if(input instanceof Float) {
-                    return Float.compare((Float)input, FLOAT_ZERO) == 0;
+                if(input instanceof Float float1) {
+                    return Float.compare(float1, FLOAT_ZERO) == 0;
                 }
-                if(input instanceof Double) {
-                    return Double.compare((Double)input, DOUBLE_ZERO) == 0;
+                if(input instanceof Double double1) {
+                    return Double.compare(double1, DOUBLE_ZERO) == 0;
                 }
                 return input.longValue() == 0;
             }
@@ -166,11 +166,11 @@ public final class ResultPredicates {
             @Override
             public boolean apply(@Nullable Number input) {
                 checkNotNull(input);
-                if(input instanceof Float) {
-                    return Float.compare((Float)input, FLOAT_ZERO) < 0;
+                if(input instanceof Float float1) {
+                    return Float.compare(float1, FLOAT_ZERO) < 0;
                 }
-                if(input instanceof Double) {
-                    return Double.compare((Double)input, DOUBLE_ZERO) < 0;
+                if(input instanceof Double double1) {
+                    return Double.compare(double1, DOUBLE_ZERO) < 0;
                 }
                 return input.longValue() < 0;
             }
@@ -188,11 +188,11 @@ public final class ResultPredicates {
             @Override
             public boolean apply(@Nullable Number input) {
                 checkNotNull(input);
-                if(input instanceof Float) {
-                    return Float.compare((Float)input, FLOAT_ZERO) > 0;
+                if(input instanceof Float float1) {
+                    return Float.compare(float1, FLOAT_ZERO) > 0;
                 }
-                if(input instanceof Double) {
-                    return Double.compare((Double)input, DOUBLE_ZERO) > 0;
+                if(input instanceof Double double1) {
+                    return Double.compare(double1, DOUBLE_ZERO) > 0;
                 }
                 return input.longValue() > 0;
             }

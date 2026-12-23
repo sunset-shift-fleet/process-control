@@ -81,8 +81,8 @@ public class ParallelBranchProcessorImpl implements ParallelBranchProcessor {
 
     @Override
     public void destroy() {
-        if (executor instanceof ExecutorService && !((ExecutorService)executor).isShutdown()) {
-            ((ExecutorService)executor).shutdown();
+        if (executor instanceof ExecutorService service && !service.isShutdown()) {
+            service.shutdown();
         }
         if (branches != null && !branches.isEmpty()) {
             LifecycleManager.destroy(branches);

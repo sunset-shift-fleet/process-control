@@ -1,10 +1,13 @@
 package cn.ideabuffer.process.core.exceptions;
 
+import java.io.Serial;
+
 /**
  * @author sangjian.sj
  * @date 2020/04/06
  */
 public class ProcessException extends RuntimeException {
+    @Serial
     private static final long serialVersionUID = -6920149606131940717L;
 
     public ProcessException() {

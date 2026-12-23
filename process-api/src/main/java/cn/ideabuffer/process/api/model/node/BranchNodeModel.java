@@ -3,12 +3,15 @@ package cn.ideabuffer.process.api.model.node;
 import cn.ideabuffer.process.core.nodes.branch.BranchNode;
 import org.jetbrains.annotations.NotNull;
 
+import java.io.Serial;
+
 /**
  * @author sangjian.sj
  * @date 2020/06/22
  */
 public class BranchNodeModel<R extends BranchNode> extends ExecutableNodeModel<R> {
 
+    @Serial
     private static final long serialVersionUID = 5994716736654605209L;
 
     public BranchNodeModel(@NotNull R node) {

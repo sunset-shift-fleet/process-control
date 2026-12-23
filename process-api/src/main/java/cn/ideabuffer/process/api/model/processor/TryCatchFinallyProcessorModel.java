@@ -10,6 +10,7 @@ import cn.ideabuffer.process.core.nodes.branch.BranchNode;
 import cn.ideabuffer.process.core.processors.TryCatchFinallyProcessor;
 import org.jetbrains.annotations.NotNull;
 
+import java.io.Serial;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -18,6 +19,7 @@ import java.util.List;
  * @date 2020/06/22
  */
 public class TryCatchFinallyProcessorModel<R extends TryCatchFinallyProcessor> extends ProcessorModel<R> {
+    @Serial
     private static final long serialVersionUID = 1656596845938118061L;
 
     private BranchNodeModel tryBranchModel;
@@ -83,6 +85,7 @@ public class TryCatchFinallyProcessorModel<R extends TryCatchFinallyProcessor> e
 
     public static class CatchMapperModel extends Model<TryCatchFinallyNode.CatchMapper> {
 
+        @Serial
         private static final long serialVersionUID = 2184647179857736021L;
         private String expClassName;
 

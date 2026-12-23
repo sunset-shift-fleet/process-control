@@ -27,8 +27,8 @@ public class ProcessUtils {
                 Set<Key<?>> mrKeys = manager.getReadableKeys();
                 Set<Key<?>> mwKeys = manager.getWritableKeys();
                 Key<?> resultKey = null;
-                if (manager instanceof ExecutableNode) {
-                    resultKey = ((ExecutableNode)manager).getResultKey();
+                if (manager instanceof ExecutableNode node) {
+                    resultKey = node.getResultKey();
                 }
                 if (mrKeys != null && !mrKeys.isEmpty()) {
                     Set<Key<?>> unregisteredKeys = new HashSet<>();

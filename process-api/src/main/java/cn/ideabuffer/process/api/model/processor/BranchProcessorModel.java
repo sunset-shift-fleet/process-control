@@ -7,6 +7,7 @@ import cn.ideabuffer.process.core.nodes.ExecutableNode;
 import cn.ideabuffer.process.core.processors.BranchProcessor;
 import org.jetbrains.annotations.NotNull;
 
+import java.io.Serial;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -15,6 +16,7 @@ import java.util.List;
  * @date 2020/06/22
  */
 public class BranchProcessorModel<R extends BranchProcessor> extends ProcessorModel<R> {
+    @Serial
     private static final long serialVersionUID = 1656596845938118061L;
 
     private int nodeCount;

@@ -62,17 +62,17 @@ public class ProcessDefinitionBuilder<R> implements Builder<ProcessDefinition<R>
     private void checkKeyRegistry(Node node) {
         List<Node> currentNodes = new LinkedList<>();
         currentNodes.add(node);
-        if (node instanceof ComplexNodes) {
-            List<Node> nodes = ((ComplexNodes) node).getNodes();
+        if (node instanceof ComplexNodes complexNodes) {
+            List<Node> nodes = complexNodes.getNodes();
             if (nodes != null) {
                 currentNodes.addAll(nodes);
             }
         }
         Map<Node, Key<?>> unDeclaredKeys = new HashMap<>();
         for (Node currentNode : currentNodes) {
-            if (currentNode instanceof KeyManager) {
-                Set<Key<?>> readableKeys = ((KeyManager) currentNode).getReadableKeys();
-                Set<Key<?>> writableKeys = ((KeyManager) currentNode).getWritableKeys();
+            if (currentNode instanceof KeyManager manager) {
+                Set<Key<?>> readableKeys = manager.getReadableKeys();
+                Set<Key<?>> writableKeys = manager.getWritableKeys();
                 if (readableKeys != null) {
                     for (Key<?> readableKey : readableKeys) {
                         if (!this.declaringKeys.contains(readableKey)) {
