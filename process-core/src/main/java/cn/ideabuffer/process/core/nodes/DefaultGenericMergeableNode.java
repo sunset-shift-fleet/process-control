@@ -47,8 +47,8 @@ public class DefaultGenericMergeableNode<R> extends AbstractMergeableNode implem
     @Override
     public void destroy() {
         super.destroy();
-        if (processor instanceof Lifecycle lifecycle) {
-            LifecycleManager.destroy(lifecycle);
+        if (processor instanceof Lifecycle) {
+            LifecycleManager.destroy((Lifecycle)processor);
         }
     }
 
@@ -58,8 +58,8 @@ public class DefaultGenericMergeableNode<R> extends AbstractMergeableNode implem
             throw new NullPointerException("processor cannot be null!");
         }
         super.initialize();
-        if (processor instanceof Lifecycle lifecycle) {
-            LifecycleManager.initialize(lifecycle);
+        if (processor instanceof Lifecycle) {
+            LifecycleManager.initialize((Lifecycle)processor);
         }
     }
 

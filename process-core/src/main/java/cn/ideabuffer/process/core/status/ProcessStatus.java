@@ -3,7 +3,6 @@ package cn.ideabuffer.process.core.status;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -12,7 +11,6 @@ import java.io.Serializable;
  */
 public class ProcessStatus implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = 8817242079278554141L;
     private boolean proceed;
     private ProcessErrorCode errorCode;

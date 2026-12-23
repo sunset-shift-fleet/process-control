@@ -62,8 +62,8 @@ public class DefaultProcessInstance<R> extends AbstractExecutableNode<ProcessSta
         }
         for (Node node : definition.getNodes()) {
             nodes.add(node);
-            if (node instanceof ComplexNodes complexNodes) {
-                List<Node> cascadeNodes = complexNodes.getNodes();
+            if (node instanceof ComplexNodes) {
+                List<Node> cascadeNodes = ((ComplexNodes) node).getNodes();
                 if (cascadeNodes != null) {
                     nodes.addAll(cascadeNodes);
                 }

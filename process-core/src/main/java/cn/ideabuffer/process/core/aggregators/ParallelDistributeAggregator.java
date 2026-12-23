@@ -115,8 +115,8 @@ public class ParallelDistributeAggregator<R> extends AbstractAggregator implemen
 
     @Override
     public void destroy() {
-        if (executor instanceof ExecutorService service && !service.isShutdown()) {
-            service.shutdown();
+        if (executor instanceof ExecutorService && !((ExecutorService)executor).isShutdown()) {
+            ((ExecutorService)executor).shutdown();
         }
     }
 

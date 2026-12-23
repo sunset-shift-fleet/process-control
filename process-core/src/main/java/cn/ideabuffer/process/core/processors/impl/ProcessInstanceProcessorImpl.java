@@ -34,13 +34,13 @@ public class ProcessInstanceProcessorImpl<R> implements ProcessInstanceProcessor
                 continue;
             }
 
-            if (node instanceof ExecutableNode executableNode) {
+            if (node instanceof ExecutableNode) {
                 checkMode(node);
                 Context ctx = context;
                 if (node instanceof ProcessInstance) {
                     ctx = context.cloneContext();
                 }
-                status = executableNode.execute(ctx);
+                status = ((ExecutableNode)node).execute(ctx);
                 if (ProcessStatus.isComplete(status)) {
                     break;
                 }

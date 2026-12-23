@@ -2,7 +2,6 @@ package cn.ideabuffer.process.api.model.executor;
 
 import org.jetbrains.annotations.NotNull;
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.Executor;
@@ -15,21 +14,19 @@ import java.util.concurrent.ThreadPoolExecutor;
  */
 public class ExecutorModel implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = -7396165599337428106L;
 
     public static ExecutorModel from(Executor executor) {
         if (executor == null) {
             return null;
         }
-        if (executor instanceof ThreadPoolExecutor poolExecutor) {
-            return new ThreadPoolExecutorModel(poolExecutor);
+        if (executor instanceof ThreadPoolExecutor) {
+            return new ThreadPoolExecutorModel((ThreadPoolExecutor)executor);
         }
         return null;
     }
 
     class BlockingQueueModel implements Serializable {
-        @Serial
         private static final long serialVersionUID = 2181319050723525711L;
         private String className;
         private int size;
@@ -57,7 +54,6 @@ public class ExecutorModel implements Serializable {
     }
 
     class RejectPolicyModel implements Serializable {
-        @Serial
         private static final long serialVersionUID = -4317760947473989151L;
         private String className;
 

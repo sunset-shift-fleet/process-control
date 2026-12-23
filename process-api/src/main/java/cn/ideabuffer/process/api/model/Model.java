@@ -4,7 +4,6 @@ import cn.ideabuffer.process.annotation.model.ResourceModel;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import org.jetbrains.annotations.NotNull;
 
-import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -13,7 +12,6 @@ import java.io.Serializable;
  */
 public class Model<R> implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = -1530203417363796983L;
 
     private String id;

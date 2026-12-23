@@ -4,15 +4,12 @@ import cn.ideabuffer.process.api.model.Model;
 import cn.ideabuffer.process.core.Node;
 import org.jetbrains.annotations.NotNull;
 
-import java.io.Serial;
-
 /**
  * @author sangjian.sj
  * @date 2020/06/20
  */
 public class NodeModel<R extends Node> extends Model<R> {
 
-    @Serial
     private static final long serialVersionUID = -4090498585897073047L;
 
     public NodeModel(@NotNull R resource) {

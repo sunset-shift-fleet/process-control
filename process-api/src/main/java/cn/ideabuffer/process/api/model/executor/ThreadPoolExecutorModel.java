@@ -2,7 +2,6 @@ package cn.ideabuffer.process.api.model.executor;
 
 import org.jetbrains.annotations.NotNull;
 
-import java.io.Serial;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
@@ -12,7 +11,6 @@ import java.util.concurrent.TimeUnit;
  */
 public class ThreadPoolExecutorModel extends ExecutorModel {
 
-    @Serial
     private static final long serialVersionUID = -415065561971976337L;
 
     public ThreadPoolExecutorModel(@NotNull ThreadPoolExecutor executor) {

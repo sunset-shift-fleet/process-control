@@ -195,8 +195,8 @@ public abstract class AbstractExecutableNode<R, P extends Processor<R>> extends 
         // 5. 执行后置操作
         postExecution(ctx, result);
         // 6. 如果Processor的返回值类型是ProcessStatus，则直接返回result
-        if (result instanceof ProcessStatus processStatus) {
-            return processStatus;
+        if (result instanceof ProcessStatus) {
+            return (ProcessStatus)result;
         }
         // 7. 判断是否满足returnCondition
         if (!parallel && returnCondition != null && returnCondition.onCondition(result)) {
@@ -253,8 +253,8 @@ public abstract class AbstractExecutableNode<R, P extends Processor<R>> extends 
     }
 
     protected R onException(@NotNull Throwable t) throws Exception {
-        if (t instanceof Exception exception) {
-            throw exception;
+        if (t instanceof Exception) {
+            throw (Exception) t;
         } else {
             throw new ProcessException(t);
         }
@@ -326,19 +326,19 @@ public abstract class AbstractExecutableNode<R, P extends Processor<R>> extends 
     @Override
     public void initialize() {
         super.initialize();
-        if (processor instanceof Lifecycle lifecycle) {
-            LifecycleManager.initialize(lifecycle);
+        if (processor instanceof Lifecycle) {
+            LifecycleManager.initialize((Lifecycle)processor);
         }
     }
 
     @Override
     public void destroy() {
         super.destroy();
-        if (executor instanceof ExecutorService service && !service.isShutdown()) {
-            service.shutdown();
+        if (executor instanceof ExecutorService && !((ExecutorService)executor).isShutdown()) {
+            ((ExecutorService)executor).shutdown();
         }
-        if (processor instanceof Lifecycle lifecycle) {
-            LifecycleManager.destroy(lifecycle);
+        if (processor instanceof Lifecycle) {
+            LifecycleManager.destroy((Lifecycle)processor);
         }
     }
 

@@ -3,7 +3,6 @@ package cn.ideabuffer.process.core.context;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.util.Objects;
 
@@ -16,7 +15,6 @@ import java.util.Objects;
  */
 public class Key<V> implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = 6760427218917294279L;
 
     /**

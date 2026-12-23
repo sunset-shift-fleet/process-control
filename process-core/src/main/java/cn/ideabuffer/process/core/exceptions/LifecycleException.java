@@ -1,14 +1,11 @@
 package cn.ideabuffer.process.core.exceptions;
 
-import java.io.Serial;
-
 /**
  * @author sangjian.sj
  * @date 2020/04/06
  */
 public class LifecycleException extends RuntimeException {
 
-    @Serial
     private static final long serialVersionUID = 3150430169711976695L;
 
     public LifecycleException() {

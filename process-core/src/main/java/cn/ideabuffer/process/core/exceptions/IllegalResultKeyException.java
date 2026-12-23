@@ -1,14 +1,11 @@
 package cn.ideabuffer.process.core.exceptions;
 
-import java.io.Serial;
-
 /**
  * @author sangjian.sj
  * @date 2020/06/09
  */
 public class IllegalResultKeyException extends RuntimeException {
 
-    @Serial
     private static final long serialVersionUID = -6580355811859432505L;
 
     public IllegalResultKeyException() {

@@ -1,14 +1,11 @@
 package cn.ideabuffer.process.core.exceptions;
 
-import java.io.Serial;
-
 /**
  * @author sangjian.sj
  * @date 2020/06/09
  */
 public class UnregisteredKeyException extends RuntimeException {
 
-    @Serial
     private static final long serialVersionUID = 5344792732236522159L;
 
     public UnregisteredKeyException() {
